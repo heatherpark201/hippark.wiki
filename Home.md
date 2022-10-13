@@ -2,7 +2,7 @@ Welcome to the Hippark wiki!
 
 # Project Design Documents
 
-- Placeholder for link to live page
+- [https://heroku-hippark.herokuapp.com/](HIPPARK)
 
 - [MVP list](mvp-list)
 - [Schema](schema)

@@ -25,8 +25,8 @@
 | column name     | data type | details                        |
 | :-----------    | :-------: | :----------------------------- |
 | `id`            |  integer  | not null, primary key          |
-| `host_id`       |  integer  | not null, indexed, foreign key |
 | `title`         |  string   | not null, indexed, unique      |
+| `host_id`       |  integer  | not null, indexed, foreign key |
 | `description`   |  string   | not null                       |
 | `street_address`|  string   | not null                       |
 | `city`          |  string   | not null, indexed              |
@@ -36,8 +36,10 @@
 | `region`        |  string   | not null, indexed              |
 | `listing_type`  |  string   | not null                       |
 | `max_guests`    |  integer  | not null                       |
-| `price`         |  float    | not null                       |
+| `price`         |  integer  | not null                       |
 | `is_live`       |  boolean  | not null, default false        |
+| `lat`           |  float    | not null                       |
+| `lng`           |  float    | not null                       |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
